@@ -1,1 +1,26 @@
-{ "updatedAt": null, "items": {}, "stale": 0 }
+{
+  "updatedAt": "2026-12-03T06:29:01.150Z",
+  "items": {
+    "samgyeopsal": {
+      "status": "stale"
+    },
+    "moksal": {
+      "status": "stale"
+    },
+    "sausage": {
+      "status": "stale"
+    },
+    "ssam": {
+      "status": "stale"
+    },
+    "kimchi": {
+      "status": "ok",
+      "price": 7900
+    },
+    "sauce": {
+      "status": "ok",
+      "price": 6940
+    }
+  },
+  "stale": 4
+}
