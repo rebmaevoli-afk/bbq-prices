@@ -1,0 +1,34 @@
+name: update-prices
+
+on:
+  schedule:
+    # 한국시간 03:17, 04:17, 05:17, 06:17 (한 번에 최대 6개 품목씩 확인해 API 한도를 보호)
+    - cron: '17 18-21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Update prices
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+        run: node scripts/update.mjs
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json prices.json
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "chore: update prices" && git push; fi
