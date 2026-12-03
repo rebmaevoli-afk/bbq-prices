@@ -1,1 +1,57 @@
-{ "items": {} }
+{
+  "items": {
+    "samgyeopsal": {
+      "checkedAt": 1796283403207,
+      "miss": 1,
+      "status": "stale"
+    },
+    "moksal": {
+      "pid": 7825533516,
+      "price": 12390,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796283403207
+    },
+    "sausage": {
+      "pid": 7944735204,
+      "price": 7900,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796283403207
+    },
+    "ssam": {
+      "pid": 4618265899,
+      "price": 2980,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796283403207
+    },
+    "kimchi": {
+      "pid": 344626910,
+      "price": 7900,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796283403207
+    },
+    "sauce": {
+      "pid": 9486708276,
+      "price": 6940,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796283403207
+    }
+  },
+  "updatedAt": "2026-12-03T07:36:43.207Z",
+  "lastReport": {
+    "at": "2026-12-03T07:36:43.207Z",
+    "checked": [
+      "samgyeopsal:stale:-:n10:absent",
+      "moksal:ok:12390:n10:found",
+      "sausage:ok:7900:n4:found",
+      "ssam:ok:2980:n10:found",
+      "kimchi:ok:7900:n10:found",
+      "sauce:ok:6940:n6:found"
+    ],
+    "errors": []
+  }
+}
