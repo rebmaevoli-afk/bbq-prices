@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:36:43.207Z",
+  "updatedAt": "2026-12-04T09:42:56.099Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -23,7 +23,30 @@
     "sauce": {
       "status": "ok",
       "price": 6940
+    },
+    "cutlery": {
+      "status": "ok",
+      "price": 5420
+    },
+    "plates": {
+      "status": "stale"
+    },
+    "marshmallow": {
+      "status": "ok",
+      "price": 5670
+    },
+    "shin_big": {
+      "status": "ok",
+      "price": 7440
+    },
+    "shin_black": {
+      "status": "ok",
+      "price": 8700
+    },
+    "jin_spicy": {
+      "status": "ok",
+      "price": 5880
     }
   },
-  "stale": 1
+  "stale": 2
 }
