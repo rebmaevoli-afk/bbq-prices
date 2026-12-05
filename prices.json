@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:42:56.099Z",
+  "updatedAt": "2026-12-05T00:59:39.618Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -46,7 +46,29 @@
     "jin_spicy": {
       "status": "ok",
       "price": 5880
+    },
+    "jin_mild": {
+      "status": "stale"
+    },
+    "kimchi_sabal": {
+      "status": "ok",
+      "price": 6840
+    },
+    "wangttukkeong": {
+      "status": "ok",
+      "price": 6720
+    },
+    "jin_jjamppong": {
+      "status": "stale"
+    },
+    "ojingeo": {
+      "status": "ok",
+      "price": 8220
+    },
+    "mupama": {
+      "status": "ok",
+      "price": 7440
     }
   },
-  "stale": 2
+  "stale": 4
 }
