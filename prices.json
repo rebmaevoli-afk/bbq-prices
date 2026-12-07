@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:08:09.151Z",
+  "updatedAt": "2026-12-07T00:16:14.153Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -36,12 +36,12 @@
       "price": 5670
     },
     "shin_big": {
-      "status": "ok",
+      "status": "stale",
       "price": 7440
     },
     "shin_black": {
       "status": "ok",
-      "price": 8700
+      "price": 8640
     },
     "jin_spicy": {
       "status": "ok",
@@ -74,5 +74,5 @@
       "price": 6950
     }
   },
-  "stale": 4
+  "stale": 5
 }
