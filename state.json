@@ -75,14 +75,14 @@
     },
     "jin_spicy": {
       "pid": 7235400784,
-      "price": 5880,
+      "price": 6290,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796377376099
+      "checkedAt": 1796710023811
     },
     "jin_mild": {
-      "checkedAt": 1796432379618,
-      "miss": 1,
+      "checkedAt": 1796710023811,
+      "miss": 2,
       "status": "stale"
     },
     "kimchi_sabal": {
@@ -90,26 +90,28 @@
       "price": 6840,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796432379618
+      "checkedAt": 1796710023811
     },
     "wangttukkeong": {
       "pid": 6225007107,
-      "price": 6720,
+      "price": 5370,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796432379618
+      "checkedAt": 1796710023811
     },
     "jin_jjamppong": {
-      "checkedAt": 1796432379618,
-      "miss": 1,
-      "status": "stale"
+      "pid": 7656424,
+      "price": 6660,
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1796710023811
     },
     "ojingeo": {
       "pid": 8244066711,
       "price": 8220,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796432379618
+      "checkedAt": 1796710023811
     },
     "mupama": {
       "pid": 2438590,
@@ -126,16 +128,16 @@
       "checkedAt": 1796515689151
     }
   },
-  "updatedAt": "2026-12-07T00:16:14.153Z",
+  "updatedAt": "2026-12-08T06:07:03.811Z",
   "lastReport": {
-    "at": "2026-12-07T00:16:14.153Z",
+    "at": "2026-12-08T06:07:03.811Z",
     "checked": [
-      "sauce:ok:6940:n1:found",
-      "cutlery:ok:5420:n10:found",
-      "plates:stale:-:n5:absent",
-      "marshmallow:ok:5670:n3:found",
-      "shin_big:stale:7440:n2:found",
-      "shin_black:ok:8640:n3:found"
+      "jin_spicy:ok:6290:n10:found",
+      "jin_mild:stale:-:n10:absent",
+      "kimchi_sabal:ok:6840:n6:found",
+      "wangttukkeong:ok:5370:n10:found",
+      "jin_jjamppong:ok:6660:n8:found",
+      "ojingeo:ok:8220:n10:found"
     ],
     "errors": []
   }
