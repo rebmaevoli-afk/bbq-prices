@@ -1,37 +1,37 @@
 {
   "items": {
     "samgyeopsal": {
-      "checkedAt": 1796515689151,
-      "miss": 2,
+      "checkedAt": 1796787961730,
+      "miss": 3,
       "status": "stale"
     },
     "moksal": {
       "pid": 7825533516,
-      "price": 12390,
+      "price": 11580,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796515689151
+      "checkedAt": 1796787961730
     },
     "sausage": {
       "pid": 7944735204,
       "price": 7900,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796515689151
+      "checkedAt": 1796787961730
     },
     "ssam": {
       "pid": 4618265899,
       "price": 2980,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796515689151
+      "checkedAt": 1796787961730
     },
     "kimchi": {
       "pid": 344626910,
       "price": 7900,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796515689151
+      "checkedAt": 1796787961730
     },
     "sauce": {
       "pid": 9486708276,
@@ -118,7 +118,7 @@
       "price": 7440,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1796432379618
+      "checkedAt": 1796787961730
     },
     "twigim_udon": {
       "pid": 8190963644,
@@ -128,16 +128,16 @@
       "checkedAt": 1796515689151
     }
   },
-  "updatedAt": "2026-12-08T06:07:03.811Z",
+  "updatedAt": "2026-12-09T03:46:01.730Z",
   "lastReport": {
-    "at": "2026-12-08T06:07:03.811Z",
+    "at": "2026-12-09T03:46:01.730Z",
     "checked": [
-      "jin_spicy:ok:6290:n10:found",
-      "jin_mild:stale:-:n10:absent",
-      "kimchi_sabal:ok:6840:n6:found",
-      "wangttukkeong:ok:5370:n10:found",
-      "jin_jjamppong:ok:6660:n8:found",
-      "ojingeo:ok:8220:n10:found"
+      "mupama:ok:7440:n10:found",
+      "samgyeopsal:stale:-:n10:absent",
+      "moksal:ok:11580:n10:found",
+      "sausage:ok:7900:n5:found",
+      "ssam:ok:2980:n10:found",
+      "kimchi:ok:7900:n10:found"
     ],
     "errors": []
   }

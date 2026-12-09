@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T06:07:03.811Z",
+  "updatedAt": "2026-12-09T03:46:01.730Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
     },
     "moksal": {
       "status": "ok",
-      "price": 12390
+      "price": 11580
     },
     "sausage": {
       "status": "ok",
