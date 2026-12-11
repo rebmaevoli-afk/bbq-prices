@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:39:22.157Z",
+  "updatedAt": "2026-12-11T09:15:42.423Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -41,7 +41,7 @@
     },
     "shin_black": {
       "status": "ok",
-      "price": 8640
+      "price": 8700
     },
     "jin_spicy": {
       "status": "ok",
@@ -56,7 +56,7 @@
     },
     "wangttukkeong": {
       "status": "ok",
-      "price": 5370
+      "price": 6480
     },
     "jin_jjamppong": {
       "status": "ok",
