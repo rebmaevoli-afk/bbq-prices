@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T07:57:37.548Z",
+  "updatedAt": "2026-12-15T13:57:55.217Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
     },
     "moksal": {
       "status": "ok",
-      "price": 11580
+      "price": 12390
     },
     "sausage": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "kimchi": {
       "status": "ok",
-      "price": 7600
+      "price": 7900
     },
     "sauce": {
       "status": "ok",
