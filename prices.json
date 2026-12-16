@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:57:55.217Z",
+  "updatedAt": "2026-12-16T08:36:29.704Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -33,7 +33,7 @@
     },
     "marshmallow": {
       "status": "ok",
-      "price": 5670
+      "price": 9900
     },
     "shin_big": {
       "status": "stale",
@@ -63,7 +63,7 @@
       "price": 6660
     },
     "ojingeo": {
-      "status": "ok",
+      "status": "stale",
       "price": 8220
     },
     "mupama": {
@@ -75,5 +75,5 @@
       "price": 6950
     }
   },
-  "stale": 6
+  "stale": 7
 }
