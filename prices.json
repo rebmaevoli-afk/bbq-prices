@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:06:57.545Z",
+  "updatedAt": "2026-12-17T22:07:38.356Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -14,7 +14,7 @@
     },
     "ssam": {
       "status": "ok",
-      "price": 2980
+      "price": 3240
     },
     "kimchi": {
       "status": "ok",
