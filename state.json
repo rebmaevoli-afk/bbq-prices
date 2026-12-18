@@ -35,36 +35,36 @@
     },
     "sauce": {
       "pid": 9486708276,
-      "price": 9340,
+      "price": 9570,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1797410189704
+      "checkedAt": 1797631232889
     },
     "cutlery": {
       "pid": 5871321093,
       "price": 5420,
       "status": "stale",
-      "miss": 2,
-      "checkedAt": 1797410189704
+      "miss": 3,
+      "checkedAt": 1797631232889
     },
     "plates": {
-      "checkedAt": 1797410189704,
-      "miss": 5,
+      "checkedAt": 1797631232889,
+      "miss": 6,
       "status": "stale"
     },
     "marshmallow": {
       "pid": 8402485397,
       "price": 9900,
-      "status": "ok",
-      "miss": 0,
-      "checkedAt": 1797410189704
+      "status": "stale",
+      "miss": 1,
+      "checkedAt": 1797631232889
     },
     "shin_big": {
       "pid": 1195586864,
       "price": 7440,
-      "status": "stale",
-      "miss": 2,
-      "checkedAt": 1797410189704
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1797631232889
     },
     "shin_black": {
       "pid": 8243930101,
@@ -104,7 +104,7 @@
       "price": 6660,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1797343075217
+      "checkedAt": 1797631232889
     },
     "ojingeo": {
       "pid": 8244066711,
@@ -128,16 +128,16 @@
       "checkedAt": 1797545258356
     }
   },
-  "updatedAt": "2026-12-17T22:07:38.356Z",
+  "updatedAt": "2026-12-18T22:00:32.889Z",
   "lastReport": {
-    "at": "2026-12-17T22:07:38.356Z",
+    "at": "2026-12-18T22:00:32.889Z",
     "checked": [
-      "twigim_udon:stale:6950:n8:found",
-      "samgyeopsal:stale:-:n10:absent",
-      "moksal:ok:12390:n10:found",
-      "sausage:ok:7900:n4:found",
-      "ssam:ok:3240:n10:found",
-      "kimchi:ok:7900:n10:found"
+      "jin_jjamppong:ok:6660:n6:found",
+      "sauce:ok:9570:n1:found",
+      "cutlery:stale:5420:n10:found",
+      "plates:stale:-:n10:absent",
+      "marshmallow:stale:9900:n3:found",
+      "shin_big:ok:7440:n2:found"
     ],
     "errors": []
   }
