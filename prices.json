@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:20:59.363Z",
+  "updatedAt": "2026-12-20T21:38:35.260Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -10,7 +10,7 @@
     },
     "sausage": {
       "status": "ok",
-      "price": 7900
+      "price": 11850
     },
     "ssam": {
       "status": "ok",
