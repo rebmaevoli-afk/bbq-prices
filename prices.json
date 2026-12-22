@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:38:35.260Z",
+  "updatedAt": "2026-12-22T00:38:40.267Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -25,7 +25,7 @@
       "price": 9570
     },
     "cutlery": {
-      "status": "stale",
+      "status": "ok",
       "price": 5420
     },
     "plates": {
@@ -36,7 +36,7 @@
       "price": 9900
     },
     "shin_big": {
-      "status": "ok",
+      "status": "stale",
       "price": 7440
     },
     "shin_black": {
@@ -71,9 +71,9 @@
       "price": 7440
     },
     "twigim_udon": {
-      "status": "stale",
+      "status": "ok",
       "price": 6950
     }
   },
-  "stale": 7
+  "stale": 6
 }

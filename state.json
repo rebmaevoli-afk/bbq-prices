@@ -38,33 +38,33 @@
       "price": 9570,
       "status": "ok",
       "miss": 0,
-      "checkedAt": 1797631232889
+      "checkedAt": 1797899920267
     },
     "cutlery": {
       "pid": 5871321093,
       "price": 5420,
-      "status": "stale",
-      "miss": 3,
-      "checkedAt": 1797631232889
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1797899920267
     },
     "plates": {
-      "checkedAt": 1797631232889,
-      "miss": 6,
+      "checkedAt": 1797899920267,
+      "miss": 7,
       "status": "stale"
     },
     "marshmallow": {
       "pid": 8402485397,
       "price": 9900,
       "status": "stale",
-      "miss": 1,
-      "checkedAt": 1797631232889
+      "miss": 2,
+      "checkedAt": 1797899920267
     },
     "shin_big": {
       "pid": 1195586864,
       "price": 7440,
-      "status": "ok",
-      "miss": 0,
-      "checkedAt": 1797631232889
+      "status": "stale",
+      "miss": 1,
+      "checkedAt": 1797899920267
     },
     "shin_black": {
       "pid": 8243930101,
@@ -123,21 +123,21 @@
     "twigim_udon": {
       "pid": 8190963644,
       "price": 6950,
-      "status": "stale",
-      "miss": 2,
-      "checkedAt": 1797545258356
+      "status": "ok",
+      "miss": 0,
+      "checkedAt": 1797899920267
     }
   },
-  "updatedAt": "2026-12-20T21:38:35.260Z",
+  "updatedAt": "2026-12-22T00:38:40.267Z",
   "lastReport": {
-    "at": "2026-12-20T21:38:35.260Z",
+    "at": "2026-12-22T00:38:40.267Z",
     "checked": [
-      "mupama:ok:7440:n9:found",
-      "samgyeopsal:stale:-:n10:absent",
-      "moksal:ok:12390:n10:found",
-      "sausage:ok:11850:n4:found",
-      "ssam:ok:3240:n10:found",
-      "kimchi:ok:7900:n10:found"
+      "twigim_udon:ok:6950:n8:found",
+      "sauce:ok:9570:n6:found",
+      "cutlery:ok:5420:n10:found",
+      "plates:stale:-:n5:absent",
+      "marshmallow:stale:9900:n7:found",
+      "shin_big:stale:7440:n2:found"
     ],
     "errors": []
   }
