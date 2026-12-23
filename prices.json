@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T23:09:21.967Z",
+  "updatedAt": "2026-12-23T22:58:41.042Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
     },
     "moksal": {
       "status": "ok",
-      "price": 12390
+      "price": 12160
     },
     "sausage": {
       "status": "ok",
@@ -18,7 +18,7 @@
     },
     "kimchi": {
       "status": "ok",
-      "price": 7900
+      "price": 7600
     },
     "sauce": {
       "status": "ok",
@@ -63,8 +63,8 @@
       "price": 6660
     },
     "ojingeo": {
-      "status": "stale",
-      "price": 8220
+      "status": "ok",
+      "price": 8700
     },
     "mupama": {
       "status": "ok",
@@ -75,5 +75,5 @@
       "price": 6950
     }
   },
-  "stale": 6
+  "stale": 5
 }
