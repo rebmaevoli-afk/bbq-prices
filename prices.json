@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:57:27.335Z",
+  "updatedAt": "2026-12-25T22:57:42.278Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -56,7 +56,7 @@
     },
     "wangttukkeong": {
       "status": "ok",
-      "price": 6800
+      "price": 6750
     },
     "jin_jjamppong": {
       "status": "ok",
@@ -72,7 +72,7 @@
     },
     "twigim_udon": {
       "status": "ok",
-      "price": 6950
+      "price": 6900
     }
   },
   "stale": 4
