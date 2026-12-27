@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:51:57.079Z",
+  "updatedAt": "2026-12-27T22:18:35.837Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -25,15 +25,15 @@
       "price": 9730
     },
     "cutlery": {
-      "status": "ok",
+      "status": "stale",
       "price": 5420
     },
     "plates": {
       "status": "stale"
     },
     "marshmallow": {
-      "status": "stale",
-      "price": 9900
+      "status": "ok",
+      "price": 10000
     },
     "shin_big": {
       "status": "ok",
