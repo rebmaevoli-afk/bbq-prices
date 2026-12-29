@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T01:56:02.990Z",
+  "updatedAt": "2026-12-29T23:41:19.991Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
     },
     "moksal": {
       "status": "ok",
-      "price": 12160
+      "price": 13170
     },
     "sausage": {
       "status": "ok",
@@ -71,9 +71,9 @@
       "price": 7440
     },
     "twigim_udon": {
-      "status": "ok",
+      "status": "stale",
       "price": 6900
     }
   },
-  "stale": 6
+  "stale": 7
 }
