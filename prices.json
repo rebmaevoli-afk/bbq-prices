@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:38:10.465Z",
+  "updatedAt": "2027-01-01T23:40:50.931Z",
   "items": {
     "samgyeopsal": {
       "status": "stale"
@@ -67,7 +67,7 @@
       "price": 8700
     },
     "mupama": {
-      "status": "stale",
+      "status": "ok",
       "price": 7440
     },
     "twigim_udon": {
@@ -75,5 +75,5 @@
       "price": 6900
     }
   },
-  "stale": 6
+  "stale": 5
 }
